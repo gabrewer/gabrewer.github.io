@@ -1,0 +1,68 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Speaking from '../components/landing/Speaking.astro';
+---
+
+<BaseLayout
+  title="Speaking & Workshops — Greg Brewer"
+  description="Invite Greg Brewer to speak about AI-assisted software development, engineering leadership, and how teams decide what to build."
+>
+  <div class="mx-auto max-w-4xl space-y-12 px-4 py-12 sm:py-16">
+    <header class="max-w-2xl space-y-4">
+      <h1 class="text-3xl font-bold sm:text-4xl">Speaking &amp; Workshops</h1>
+      <p class="text-lg leading-relaxed text-base-content/80">
+        I speak about what changes when AI makes software easier to build, and what still takes
+        good judgment: deciding what to build, earning trust, and knowing when the work is done.
+      </p>
+      <a
+        href="mailto:greg@gabrewer.com?subject=Speaking%20inquiry"
+        class="btn btn-primary"
+        data-posthog-event="contact_email_clicked"
+        data-posthog-placement="speaking"
+      >Invite Greg to speak</a>
+      <p class="text-sm text-base-content/70">
+        For conferences, engineering team workshops, and guest lectures. Tell me who will be in the
+        room and what you want them to take away.
+      </p>
+    </header>
+
+    <section aria-labelledby="talk-topics" class="space-y-4">
+      <h2 id="talk-topics" class="text-2xl font-bold">Talk topics</h2>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <article class="card border border-base-300 bg-base-200">
+          <div class="card-body gap-3">
+            <h3 class="card-title">When AI makes coding faster, who decides what to build?</h3>
+            <p class="leading-relaxed text-base-content/80">
+              What happens when engineers can write requirements faster than analysts can review them?
+              I share why we changed who leads discovery, and how analysts and engineers can agree on
+              what success looks like before an agent writes any code.
+            </p>
+          </div>
+        </article>
+        <article class="card border border-base-300 bg-base-200">
+          <div class="card-body gap-3">
+            <h3 class="card-title">Engineering at the Speed of AI</h3>
+            <p class="leading-relaxed text-base-content/80">
+              A fast demo isn&rsquo;t the same as a safe change. I walk through how engineers
+              review an agent&rsquo;s plan, give it a smaller job, and ask for evidence that the change
+              worked before they merge it.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <Speaking variant="past" />
+
+    <section aria-labelledby="speaker-bio" class="max-w-2xl space-y-3">
+      <h2 id="speaker-bio" class="text-2xl font-bold">Short bio</h2>
+      <p class="leading-relaxed text-base-content/80">
+        Greg Brewer is an engineering leader and co-founder of Lessi AI. He has more than 30 years
+        of experience building software and has led engineering work in education and healthcare.
+        He writes and speaks about how teams can use AI to build software without giving up the
+        judgment and collaboration that make it useful.
+      </p>
+      <a href="/about/" class="link link-primary">More about Greg Brewer</a>
+    </section>
+  </div>
+</BaseLayout>
