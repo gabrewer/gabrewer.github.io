@@ -1,0 +1,37 @@
+---
+const links = [
+  {
+    label: 'People & judgment',
+    title: 'AI Development Is Made of People!',
+    href: '/blog/ai-development-is-made-of-people/',
+    description: 'Why our business analysts took the lead on requirements, and what engineers still need to decide.',
+  },
+  {
+    label: 'The workflow',
+    title: 'AI Engineering Orchestration',
+    href: '/blog/ai-engineering-orchestration-making-the-shift-real/',
+    description: 'How I organize coding agents to plan, build, and check software without handing off the final call.',
+  },
+  {
+    label: 'Speaking & workshops',
+    title: 'Talk topics and past appearances',
+    href: '/speaking/',
+    description: 'What happens to the rest of the team when AI makes engineering faster?',
+  },
+];
+---
+
+<section aria-labelledby="start-here-heading" class="space-y-4">
+  <h2 id="start-here-heading" class="text-2xl font-bold">Start Here</h2>
+  <ul role="list" class="grid gap-4 md:grid-cols-3">
+    {links.map(({ label, title, href, description }) => (
+      <li class="rounded-box border border-base-300 bg-base-200 p-4">
+        <p class="mb-2 text-sm font-medium text-base-content/80">{label}</p>
+        <h3 class="font-semibold leading-snug">
+          <a href={href} class="link link-primary">{title}</a>
+        </h3>
+        <p class="mt-2 text-sm leading-relaxed text-base-content/80">{description}</p>
+      </li>
+    ))}
+  </ul>
+</section>

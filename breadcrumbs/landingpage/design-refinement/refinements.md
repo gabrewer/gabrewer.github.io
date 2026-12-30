@@ -140,3 +140,12 @@ These changes were made outside the automated pipeline during a design review wi
 - **Files changed**: `src/pages/speaking.astro`
 - **Alternatives considered**: Keep the narrower requirements-focused title or repeat the whole abstract; the shorter description suits the page without changing the application.
 - **Confidence**: high
+
+### Refinement: Add a curated Start Here section
+- **Date**: 2026-12-29
+- **Who**: Frontend Builder (interactive)
+- **What**: Added two selected articles and the speaking page near the top of Home, with a short description for each. Verified the generated heading order and all three destinations, and confirmed Latest Writing remains in place.
+- **Why**: First-time visitors need an introduction to Greg’s work that does not depend on what he published most recently.
+- **Files changed**: `src/components/landing/StartHere.astro`, `src/pages/index.astro`
+- **Alternatives considered**: Feature items in Latest Writing; a separate curated section preserves the chronological list. Kept the work in the speaking PR so the speaking link ships with its destination.
+- **Confidence**: high
