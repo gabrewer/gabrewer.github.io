@@ -7,6 +7,7 @@ interface Props {
   title?: string;
   description?: string;
   ogImage?: string;
+  ogImageAlt?: string;
   canonicalUrl?: string;
   ogType?: 'website' | 'article';
 }
@@ -15,6 +16,7 @@ const {
   title = 'Greg Brewer — Founder · AI Engineer',
   description = 'Greg Brewer is a Founder and AI Engineer applying engineering discipline to the AI agentic coding landscape.',
   ogImage = '/og-image.png',
+  ogImageAlt,
   canonicalUrl,
   ogType = 'website',
 } = Astro.props;
@@ -39,12 +41,14 @@ const pathname = Astro.url.pathname;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={`${siteUrl}${ogImage}`} />
+    {ogImageAlt && <meta property="og:image:alt" content={ogImageAlt} />}
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={`${siteUrl}${ogImage}`} />
+    {ogImageAlt && <meta name="twitter:image:alt" content={ogImageAlt} />}
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
