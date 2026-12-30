@@ -131,3 +131,12 @@ These changes were made outside the automated pipeline during a design review wi
 - **Files changed**: `src/pages/speaking.astro`, `src/components/landing/Speaking.astro`, `src/pages/about.astro`
 - **Alternatives considered**: Expand the homepage section only; a dedicated route gives organizers a direct link without duplicating appearance data.
 - **Confidence**: high
+
+### Refinement: Lead with the Merge talk topic
+- **Date**: 2026-12-29
+- **Who**: Frontend Builder (interactive)
+- **What**: Replaced the first speaking topic with Greg’s submitted title and a short public description that distinguishes analysts leading discovery from AI helping with investigation. Updated the page description and verified the built route, topic order, canonical URL, and unchanged CTA.
+- **Why**: The title Greg submitted to Merge better captures the effect of AI adoption on people outside engineering.
+- **Files changed**: `src/pages/speaking.astro`
+- **Alternatives considered**: Keep the narrower requirements-focused title or repeat the whole abstract; the shorter description suits the page without changing the application.
+- **Confidence**: high
