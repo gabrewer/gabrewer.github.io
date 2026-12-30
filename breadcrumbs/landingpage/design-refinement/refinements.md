@@ -122,3 +122,12 @@ These changes were made outside the automated pipeline during a design review wi
 - **Files changed**: `src/pages/about.astro`
 - **Alternatives considered**: Kept specific technologies listed as background.
 - **Confidence**: high
+
+### Refinement: Add a shareable speaking page
+- **Date**: 2026-12-29
+- **Who**: Frontend Builder (interactive)
+- **What**: Added `/speaking/` with two talk topics, a short bio, shared past appearances, and an email CTA using the existing PostHog contact event. Linked it from Home and About. Verified the build, sitemap, canonical, headings, links, and event handler with a local mock; no live inquiry or event was sent.
+- **Why**: Greg wanted a link to send to conference organizers and people making introductions while he continues writing posts.
+- **Files changed**: `src/pages/speaking.astro`, `src/components/landing/Speaking.astro`, `src/pages/about.astro`
+- **Alternatives considered**: Expand the homepage section only; a dedicated route gives organizers a direct link without duplicating appearance data.
+- **Confidence**: high

@@ -1,5 +1,11 @@
 ---
-// Speaking & Training section
+interface Props {
+  variant?: 'home' | 'past';
+}
+
+const { variant = 'home' } = Astro.props;
+const isHome = variant === 'home';
+
 const engagements = [
   {
     institution: 'CAMP IT Conferences',
@@ -8,7 +14,7 @@ const engagements = [
     description: 'A conference session on how AI is changing the economics of engineering, why talent density is becoming a strategic differentiator, and how technology leaders can build more responsive, future-ready teams.',
     date: 'July 16, 2026',
     type: 'Conference Talk',
-    url: 'https://campitsince1984.com/upcoming-on-site-events/upcoming-on-site-events-aidatainnovation071626/',
+    url: 'https://campitsince1984.com/past-events-2026/upcoming-on-site-events-aidatainnovation071626/',
   },
   {
     institution: 'University of Michigan',
@@ -21,14 +27,14 @@ const engagements = [
 ---
 
 <section aria-labelledby="speaking-heading" class="space-y-4">
-  <div class="badge badge-secondary badge-outline">Speaking &amp; Training</div>
-  <h2 id="speaking-heading" class="text-2xl font-bold">Talks &amp; Training</h2>
+  {isHome && <div class="badge badge-secondary badge-outline">Speaking &amp; Training</div>}
+  <h2 id="speaking-heading" class="text-2xl font-bold">{isHome ? 'Talks & Training' : 'Past appearances'}</h2>
 
   <div class="space-y-3">
     {engagements.map((eng) => (
       <div class="card bg-base-200 border border-base-300">
         <div class="card-body py-4">
-          <div class="flex items-start justify-between gap-3">
+          <div class="flex flex-col items-start gap-3 sm:flex-row sm:justify-between">
             <div>
               <!-- Institution name with accent color -->
               <p class="font-semibold text-primary">{eng.institution}</p>
@@ -36,7 +42,7 @@ const engagements = [
                 {eng.course}{eng.date && <> · {eng.date}</>}
               </p>
               <!-- Topic with accent color to draw the eye -->
-              <p class="text-sm text-accent font-medium mt-2">
+              <h3 class="text-sm text-accent font-medium mt-2">
                 &ldquo;{
                   eng.url ? (
                     <a href={eng.url} target="_blank" rel="noopener noreferrer" class="link link-hover">
@@ -46,7 +52,7 @@ const engagements = [
                     eng.topic
                   )
                 }&rdquo;
-              </p>
+              </h3>
               <p class="text-sm text-base-content/70 mt-1">{eng.description}</p>
             </div>
             <span class="badge badge-primary badge-sm shrink-0 mt-0.5">{eng.type}</span>
@@ -56,7 +62,9 @@ const engagements = [
     ))}
   </div>
 
-  <p class="text-sm text-base-content/60">
-    Available for conference talks, engineering team workshops, and guest lectures.
-  </p>
+  {isHome && (
+    <a href="/speaking/" class="link link-primary font-medium">
+      See talk topics and invite Greg to speak
+    </a>
+  )}
 </section>
