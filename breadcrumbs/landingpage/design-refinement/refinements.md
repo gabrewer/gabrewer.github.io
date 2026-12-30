@@ -113,3 +113,12 @@ These changes were made outside the automated pipeline during a design review wi
 - **Files changed**: `src/components/landing/Speaking.astro`
 - **Alternatives considered**: Add only a plain text event without a link (rejected because Greg provided the event URL and the talk title is useful as a direct outbound link).
 - **Confidence**: high
+
+### Refinement: Remove Microsoft ecosystem positioning
+- **Date**: 2026-12-29
+- **Who**: Frontend Builder (interactive)
+- **What**: Simplified the Technical Background introduction. Verified the generated About page after building.
+- **Why**: Greg no longer considers the ecosystem label relevant.
+- **Files changed**: `src/pages/about.astro`
+- **Alternatives considered**: Kept specific technologies listed as background.
+- **Confidence**: high
