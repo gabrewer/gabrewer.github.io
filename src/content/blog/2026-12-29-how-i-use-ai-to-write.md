@@ -2,7 +2,7 @@
 title: "Yes, I Use AI to Write These Posts."
 date: 2026-12-29T17:47:14-05:00
 slug: how-i-use-ai-to-write
-draft: true
+draft: false
 author: gabrewer
 comments: true
 categories: ["AI", "Writing"]
