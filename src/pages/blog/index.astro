@@ -5,7 +5,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import BlogContent from '../../components/blog/BlogContent.astro';
 
 const blogPosts = await getCollection('blog', ({ data }) => import.meta.env.DEV || !data.draft);
-const sorted = blogPosts.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const writingNote = blogPosts.find(post => post.data.slug === 'how-i-use-ai-to-write');
+const sorted = blogPosts.filter(post => post !== writingNote).sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
 const MORE_MARKER = '<!--more-->';
 
@@ -47,6 +48,12 @@ function formatDate(d: Date) {
       <p class="text-base-content/70">
         Writing on AI engineering, software architecture, and leadership.
       </p>
+      {writingNote && (
+        <p class="text-sm">
+          <span class="badge badge-sm badge-ghost mr-2">Pinned</span>
+          <a class="link link-primary" href={`/blog/${getSlug(writingNote)}`}>{writingNote.data.title}</a>
+        </p>
+      )}
     </header>
 
     <div class="space-y-10">
