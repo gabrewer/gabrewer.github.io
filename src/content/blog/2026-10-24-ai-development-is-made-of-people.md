@@ -7,6 +7,10 @@ author: gabrewer
 comments: true
 categories: ["AI", "Development", "Leadership"]
 tags: ["post"]
+description: "We used AI to write requirements faster. Here’s why we put business analysts in charge of discovery, and what engineers still needed to decide."
+socialImage:
+  path: /images/social/ai-development-is-made-of-people.png
+  alt: "AI Development Is Made of People! An article by Greg Brewer."
 ---
 
 Most conversations about AI in software development start with developers writing code faster.
@@ -134,3 +138,9 @@ This also makes the software engineer's role more meaningful in new ways. Engine
 We're still refining how we do this. Feedback from the whole team helps us improve both the software and the process that produces it. AI amplifies engineers' contribution by helping them apply their technical judgment to decisions across the organization.
 
 In earlier posts, I said the work was moving up. I'm also seeing it move outward, beyond the engineering team, to the people who help decide what the software needs to do in the first place.
+
+---
+
+## Read next
+
+[AI Engineering Orchestration: Making the Shift Real](/blog/ai-engineering-orchestration-making-the-shift-real/) explains how I organize agents to plan, build, and review changes, and where engineers make the calls.

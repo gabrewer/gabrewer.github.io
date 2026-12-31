@@ -22,6 +22,10 @@ const blogSchema = z.object({
   categories: categoriesSchema,
   tags: tagsSchema,
   description: z.string().optional(),
+  socialImage: z.object({
+    path: z.string().startsWith('/images/'),
+    alt: z.string().min(1),
+  }).optional(),
   permalink: z.string().optional(),
   slug: z.string().optional(),
 });
