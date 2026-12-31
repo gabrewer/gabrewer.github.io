@@ -15,3 +15,12 @@
 - **Files changed**: `astro.config.mjs`, `src/data/legacy-redirects.mjs`
 - **Alternatives considered**: Infer historical paths from current filenames or redirect all missing routes to `/blog/`. Neither preserves exact matches, particularly Collection+JSON and Aspire. Retired category and pagination paths are out of scope.
 - **Confidence**: high for the builds; verify production after deployment.
+
+### Refinement: Repair malformed links in three 2014 roundups
+- **Date**: 2026-12-30
+- **Who**: Frontend Builder (interactive)
+- **What**: Fixed seven malformed article links with verified HTTPS destinations, using Microsoft Learn for two retired MSDN blog URLs and the author’s site for the DZone item. Preserved two titles as plain text: the Agile Manifesto item had no identifiable destination, and the Visual Studio Magazine destination could not be verified. Checked the build, rendered links, and unchanged roundup canonicals.
+- **Why**: Stop readers from following external-looking links to local 404s or mismatched articles, while preserving the original archive text.
+- **Files changed**: `src/content/links/2014-05-29.md`, `src/content/links/2014-06-01.md`, `src/content/links/2014-06-10.md`
+- **Alternatives considered**: Add HTTPS mechanically; rejected because it would preserve the duplicate destination under mismatched titles and leave several links unverified.
+- **Confidence**: high for verified destinations and the built output.
