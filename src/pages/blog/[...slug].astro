@@ -34,6 +34,8 @@ const tags = post.data.tags ?? [];
 <BaseLayout
   title={`${post.data.title} — Greg Brewer`}
   description={post.data.description ?? `${post.data.title} by Greg Brewer`}
+  ogImage={post.data.socialImage?.path}
+  ogImageAlt={post.data.socialImage?.alt}
   ogType="article"
 >
   <article class="max-w-2xl mx-auto px-4 py-12 space-y-8">
